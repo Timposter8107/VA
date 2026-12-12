@@ -1,0 +1,15 @@
+1. Was war der schwierigste / zeitaufwendigste Teil des ganzen Prozess?
+2. Was ging schneller / war einfacher als du ursprünglich dachtest?
+3. Was hättest du mit deinem aktuellen Wissen anfangs anders gemacht, um Zeit zu sparen?
+4. Wie gingst du mit dem Problem um, dass COLLADA von mancher Software (z.B. Blender) nicht mehr unterstüstzt ist?
+	* (Falls nicht Blender) Welche Softwares verwendest du für 3-D Modelling?
+5. Wie genau beinflussten neue BeamNG updates (unter anderem zum World Editor) den Prozess? 
+	* Welche neuen Probleme tritten auf?
+	* Was ging plötzlich besser?
+6. Wie wichtig war Dokumentation von Fortschritten für dich?
+7. Wie würdest du den Release-Prozess im Repository beschreiben?
+8. Du erklärst in deinem neuesten Video, wie genau du KI beim erstellen deiner Map genutzt hast (Geodata und File Cleanup),
+   * Wie nimmst du die aktuellen Veränderungen bezüglich "Vibe-Coded" Mods war?
+   * Wo ziehst du persönlich die Linie zwischen AI-Assisted Programming und Vibe-Coding?
+9. Was rätst du Personen, die auch eine eigene Map erstellen möchten?
+10. Wo sollte man beim erstellen einer Map / Modding generell so detailiert wie möglich arbeiten?
